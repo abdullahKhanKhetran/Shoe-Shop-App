@@ -1,3 +1,5 @@
+This was my take on an ecommerce shoe shop app 
+this app got unique uis  for landcsape and portrait
 # shopping_app
 
 A new Flutter project.
